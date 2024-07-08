@@ -3,7 +3,7 @@
 # Abstract 
 Ancient Chinese characters, which are referred to as “oracle bone scripts”, are hieroglyphic characters. These characters are essentially “low resolution” pictures that magnify the unique features of objects or even actions. We can actually use these characters as heuristical guidelines in setting up AI models for object or action recognition. 
 
-1) Since these characters already capture features, we should be able to create models based on these exemplified feature for training. We could consider this to be one more dimension in CNNs. 
+1) Since these characters already capture features, we should be able to create models based on these exemplified feature for training. We could consider this to be parallel to edge detection in CNNs. 
 
 2) If we fail at the “low-resolution” approach, we can use the unique features of Chinese characters to “infer” an action and test for that action through a model constructed for that action. (This is a mouthful, but explained below) 
 
@@ -15,7 +15,7 @@ Ancient Chinese characters, which are referred to as “oracle bone scripts”, 
 
 Of course, with all these features, we should not expect this to replace other CNN models, but rather one more tool in the tool box. 
 
-# 1. One more dimension in CNNs
+# 1. One more layer in CNNs
 Convolutional neural-networks (CNNs) are used for pattern/image recognition. The convolution part magnifies the features of an object. Those features most likely resides on the edge of different objects. However this is not how human beings read objects, which leads to the topic of this initiative. First of all, let’s look at some recent papers that human beings recognize an [object by perceiving its skeletal abstraction](https://www.scientificamerican.com/article/no-bones-about-it-people-recognize-objects-by-visualizing-their-skeletons/) (also [here ](https://www.nature.com/articles/s41598-019-45268-y)and [here](https://news.emory.edu/stories/2019/08/esc_skeletal_shapes/campus.html)). This may be scientific validation and justification of what should be obvious since drawing of cavemen or even stick figures drawn by children. One can imagine there is a direct link from prehistoric ancient drawings to ancient hieroglyphic characters. Ancient Chinese characters are hieroglyphic. And these hieroglyphic characters happen to be skeletal abstractions of items. Ancient Egyptians are hieroglyphic too, but decoding ancient Egyptian is a monumental task of its own. Luckily on the other hand, there is a clear M:1:1:1:1 mapping from ancient tortoise and Oracle Bone script (甲骨文）to Bronze script (金文) to Xiao Zhuan (小篆 a curly calligraphic writing style) to traditional Chinese (繁体) to the most recent simplified Chinese and plenty of literature in between. (NOTE: Yes M means many, Chinese characters have been regulated over the years, so there could be many characters or styles of the same character denoting the same object.)
 
 
