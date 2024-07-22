@@ -1,5 +1,3 @@
-# Pictures coming up
-
 # Abstract 
 Ancient Chinese characters, which are referred to as “oracle bone scripts”, are hieroglyphic characters. These characters are essentially “low resolution” pictures that magnify the unique features of objects or even actions. We can actually use these characters as heuristical guidelines in setting up AI models for object or action recognition. 
 
