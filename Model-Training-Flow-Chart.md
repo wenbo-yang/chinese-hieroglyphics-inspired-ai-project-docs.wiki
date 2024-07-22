@@ -6,29 +6,28 @@ Model training data flow chart:
 Training Data Storage Data Model: 
 ```
 [
-{
-id: hashed_character_uuid_for_走, // using character to hash a key for uuid (is this really needed, maybe for globlization)```
-content: {
-char: '走',
-friendlyName: 'run', // culturally agnostic name for characters
-data: [
-['hashKey1', 'compressed_binary_string'], // 
-['hashKey2', 'compressed_binary_string']
-...
-]
-}
-},
-{
-id: hashed_character_uuid_for_奔,
-content:
-{
-char: '奔',
-friendlyName: 'run_fast',
-data: [
-...
-]
-  ...
-}
+    {
+        id: hashed_character_uuid_for_走, // using character to hash a key for uuid (is this really needed, maybe for globlization)```
+        content: {
+            char: '走',
+            friendlyName: 'run', // culturally agnostic name for characters
+            data: [
+                        ['hashKey1', 'compressed_binary_string'], 
+                        ['hashKey2', 'compressed_binary_string']
+                        // ...
+            ]
+        }
+    },
+    {
+        id: hashed_character_uuid_for_奔,
+        content: {
+        char: '奔',
+        friendlyName: 'run_fast',
+        data: [
+            //...
+        ]
+    },
+    // ...
 ]
 ```
 
@@ -45,13 +44,14 @@ Flow chart
 ![model training model flow char](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/model_training_flow_chart/model_flow_chart.png)
 
 Character Model Data Model: 
-
+```
 {
     executionId: 'uuid_for_execution',
     updated: 1721619719141, // time stamp
     status: 'FINISHED', // status among CREATED, INPROGRESS, FINISHED, NO
     modelPath: 'path_to_model_where_it_is_saved'
 }
+```
 
 Since models are generally big even 30x30 image models are in the 100s of MBs, we need to save it to an actual storage. 
 
