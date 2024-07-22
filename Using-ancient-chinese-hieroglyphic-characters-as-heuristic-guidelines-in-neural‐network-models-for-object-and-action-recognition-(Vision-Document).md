@@ -69,7 +69,8 @@ NOTE: Now the obvious short fall of this is that ancient Chinese could not have 
 # 2. Use characters to "guess" actions
 To really have a general purpose AI, we have to be-able to extract "meaning" from videos. Video is processed as a stack of images. Fundamentally, the current AI can determine that one stack of images forms to the model trained by other stacks of images. Often this needs human input as well. On one hand, this extends the current machine learning philosophy and is easy to achieve, on the other hand this would encounter scalability and often requires human intervention in order to adequately train the models. The difference between a video and a still picture is that video has things moving. This “moving” is that someone or something is performing an “action”. This action defines the content of this video as the highest abstraction. If we use the same concept of skeletal mapping, and map the skeletons into “symbols”, it will be very easy to categorize this video. Better yet, if these “symbols” happen to be Chinese characters, it suddenly becomes humanly readable. 
 
-Let’s look at a simple example of a person walking. 
+Let’s look at a simple example of a person walking.
+
 Figure 8: character for walking 
 
 ![bu_character_walking](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_8_walk_foot.png)
