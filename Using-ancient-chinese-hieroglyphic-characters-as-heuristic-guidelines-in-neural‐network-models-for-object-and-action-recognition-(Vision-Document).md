@@ -80,6 +80,7 @@ This depicts two feet on the ground, one after another. This is hard to directly
 Imaging a video, we can dice the video into a stack of images, in those images, we can construct each image of a human into a symbol. These symbols would look like the following “||人人大大人人||人人大大人人||”, we can apply simple rules to collapse the repetitive chars and get “|人大人|人大人|”. This set of symbols, although are not humanly readable, form very recognizable patterns for humans or computers. And constructing models based on these symbols is much simpler than constructing models based on raw images. However, this still needs human intervention to map these into humanly readable characters. (行: walking).
 
 Now, image we can construct a character, and use that to represent human walking, what would that look like? (you guessed it)
+
 Figure 9: symbol for walking
 
 ![symbol_for_walking](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_9_walk_symbol.png)
@@ -94,12 +95,14 @@ Figure 11: character for running (zou)
 
 ![zou_character_for_running](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_11_zou_character_run.png)
 
-In this example, it’s quit easy to map that into “走”, which in ancient Chinese means “running”. 
+In this example, it’s quit easy to map that into “走”, which in ancient Chinese means “running”.
+
 Figure 12: zou running character progression
 
 ![zou_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_12_run_zou_character_progression.png)
 
 let’s look at the example of “running fast” (奔)
+
 Figure 13: ben running fast character progression
 
 ![ben_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_13_run_fast_ben_character_progression.png)
