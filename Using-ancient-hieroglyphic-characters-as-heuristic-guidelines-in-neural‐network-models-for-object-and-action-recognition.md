@@ -20,32 +20,39 @@ Convolutional neural-networks (CNNs) are used for pattern/image recognition. The
 
 
 Now let’s look at some characters 
-[Figure 1 ](![Figure 1](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_1_che_cart.png))
-[Figure 1A another variation](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_1_che_cart_2.png)
-
+Figure 1
+![che_cart](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_1_che_cart.png)
+Figure 1A another variation
+![che_cart_variation](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_1_che_cart_2.png)
 This means a cart (车) or vehicle or quite coincidentally resembles a car. 
 
-[Figure 2](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_2_che_character_progression.png)
+Figure 2
+![che_cart_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_2_che_character_progression.png)
 
 And we can see there is a direct mapping from ancient to current Chinese characters. 
  
 There are plenty of other examples, some look more like the underlying object, some less. But the point is that the mapping itself has been done for you. (This is a goat or sheep).  
-[Figure 3](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_3_yang_goat_character_progression.png)
+Figure 3 goat
+![goat_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_3_yang_goat_character_progression.png))
 
 To make things a bit more interesting, this is “ox/cow”. You can see that in oracle bone script (left most). The visual difference between a goat and an ox/cow is the curvature of the horns. 
-[Figure 4](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_4_niu_bovine_character_progression.png)
+Figure 4 bovine
+![bovine_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_4_niu_bovine_character_progression.png)
 
 To put things together, [the re-discovery of skeletal abstraction from the recent scientific literature](https://www.scientificamerican.com/article/no-bones-about-it-people-recognize-objects-by-visualizing-their-skeletons/) and Chinese characters from not so recent years, one can see that if we construct a skeletal abstraction of objects in a complex scenery, some of the skeletons may be directly mapped to ancient Chinese characters and thus the convolution part of the CNN (or we can refer to this as skeletonization part) becomes semi transparent.
 
 Now let’s look at this example of a goat. Image there is an adequately trained CNNs that could identify different animals. In order to recognize this image,  I need to pass that image into the CNNs and select the one with the highest confidence. The CNNs may have 32 filters each with 3 channels of color, etc.
  
-[Figure 5](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_5_goat_weight_through_neural_networks.png)
+Figure 5: image through neural network
+![image_through_neural_network](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_5_goat_weight_through_neural_networks.png)
 
 Now, if I construct a skeletal abstraction of that image. We are looking at the a low resolution, black and white (so no RGB channels), and very sparse data.
 
-[Figure 6](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_6_goat_with_matching_skeleton.png)
+Figure 6: goat with matching skeleton
+![goat_with_matching_skeleton](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_6_goat_with_matching_skeleton.png)
 
-[Figure 7](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_7_image_recognition_with_skeleton.png)
+Figure 7: goat skeleton through skeleton trained network
+![skeleton_through_skeleton_trained_neural_network](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_7_image_recognition_with_skeleton.png)
 
 NOTE: Now the obvious short fall of this is that ancient Chinese could not have mobile phones, computers or many other modern inventions, then how would we be able to map those? If ancient Chinese could invent the characters, why couldn’t the modern AI invent those as well? We can use the same algorithms to draw up the skeletal abstractions of a modern object. Then congregate all the abstractions, and let them morph into a “character”, and continue to morph into curly style, traditional style, even simplified style. (Food for thought.)
 
@@ -53,43 +60,57 @@ NOTE: Now the obvious short fall of this is that ancient Chinese could not have 
 To really have a general purpose AI, we have to be-able to extract "meaning" from videos. Video is processed as a stack of images. Fundamentally, the current AI can determine that one stack of images forms to the model trained by other stacks of images. Often this needs human input as well. On one hand, this extends the current machine learning philosophy and is easy to achieve, on the other hand this would encounter scalability and often requires human intervention in order to adequately train the models. The difference between a video and a still picture is that video has things moving. This “moving” is that someone or something is performing an “action”. This action defines the content of this video as the highest abstraction. If we use the same concept of skeletal mapping, and map the skeletons into “symbols”, it will be very easy to categorize this video. Better yet, if these “symbols” happen to be Chinese characters, it suddenly becomes humanly readable. 
 
 Let’s look at a simple example of a person walking. 
-[Figure 8](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_8_walk_foot.png)
-This depicts two feet on the ground, one after another. 
+Figure 8: character for walking 
+![bu_character_walking](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_8_walk_foot.png)
+
+This depicts two feet on the ground, one after another. This is hard to directly map into skeleton abstraction.
 
 Imaging a video, we can dice the video into a stack of images, in those images, we can construct each image of a human into a symbol. These symbols would look like the following “||人人大大人人||人人大大人人||”, we can apply simple rules to collapse the repetitive chars and get “|人大人|人大人|”. This set of symbols, although are not humanly readable, form very recognizable patterns for humans or computers. And constructing models based on these symbols is much simpler than constructing models based on raw images. However, this still needs human intervention to map these into humanly readable characters. (行: walking).
 
 Now, image we can construct a character, and use that to represent human walking, what would that look like? (you guessed it)
-[Figure 9](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_9_walk_symbol.png)
-[Figure 10](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_10_walk_skeletonized_character_like.png)
+Figure 9: symbol for walking
+![symbol_for_walking](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_9_walk_symbol.png)
+
+Figure 10: character for walking
+![skeletonized_symbol_as_character_for_walking](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_10_walk_skeletonized_character_like.png)
 
 Let’s look at another example of a person running. 
-[Figure 11](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_11_zou_character_run.png)
+
+Figure 11: character for running (zou)
+![zou_character_for_running](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_11_zou_character_run.png)
 
 In this example, it’s quit easy to map that into “走”, which in ancient Chinese means “running”. 
-[Figure 12](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_12_run_zou_character_progression.png)
+Figure 12: zou running character progression
+![zou_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_12_run_zou_character_progression.png)
 
 let’s look at the example of “running fast” (奔)
-[Figure 13](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_13_run_fast_ben_character_progression.png)
+Figure 13: ben running fast character progression
+![ben_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_13_run_fast_ben_character_progression.png)
 
 In this example, we can see that this actually means “running with more foot on the ground”. 
 
 In the previous two examples, both of these videos are characterized into “actions” (walking, running). The moving part of those two videos are both the whole human body. When we construct the model, we can always focus on the “moving” part. If the whole body is moving then the whole body is to be mapped. If the hand is moving then we can focus on the hand. If the movement cannot be directly mapped into a character, we can still use the Chinese character as a guideline. Chinese characters have already defined almost all actions related to hands (please take a look at the following snippet: https://zd.hwxnet.com/bushou/hwxE6hwx89hwx8C-3.html). And we can insert this to the machine learning feedback loop. The good thing is that Chinese characters have already defined these associations. Other languages do not offer such luxury. 
-[Figure 14](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_14_characters_with_reference_to_hand.png)
+Figure 14: characters related to hand
+![characters_related_to_hand](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_14_characters_with_reference_to_hand.png)
 
-And not all movements are equally important. The following picture should offer a guideline on how to “weight” body part movement, when a person is “walking and chewing gum at the same time”.  We should have bigger weighting for head, hand and foot, but smaller weighting for other parts of the body.
-[Figure 15](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_15_weighting_for_prioritizing_weight.png)
+And not all movements are equally important. The following picture should offer a guideline on how to “weight” body part movement, when a person is “walking and chewing gum at the same time”. We should have bigger weighting for head, hand and foot, but smaller weighting for other parts of the body.
+Figure 15: weighting for human body
+![psychological_weighting_for_human_action_recognition](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_15_weighting_for_prioritizing_weight.png)
 
 (find reference for this picture)
 
 # 3. Using the characters to infer “Utilities” 
-Chinese characters offer very high level abstractions of an action. A character on its own has meaning. Many characters can be a verb, a noun, an adjective and even an adverb in different situations. An example of this is the “cook vs waiter” example. This is a very classic example of training an AI model to differentiate between two types of people based on visual cues. However, a cook is a cook because he cooks. A waiter is a waiter because he waits tables and serves food.  
-
-[Figure 16](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_16_cook_waiter.png)
+Chinese characters offer very high level abstractions of an action. A character on its own has meaning. Many characters can be a verb, a noun, an adjective and even an adverb in different situations. An example of this is the “cook vs waiter” example. This is a very classic example of training an AI model to differentiate between two types of people based on visual cues. However, a cook is a cook because he cooks. A waiter is a waiter because he waits tables and serves food.
+  
+Figure 16: cook waiter example
+![cook_waiter_example](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_16_cook_waiter.png)
 
 In the classic cook vs waiter example, two Chinese characters 厨 (cook) and 侍 (server, waiter) describes two situations. For 厨 (cook), we can see that person holding a wok over fire. And for 侍 (waiter, server), we can see that a person holding a plate with hot air coming out and bowing towards another person. We can see that in both cases, we have similar constructs of more elemental parts: a person, with hand sticking out, holding dishes over fire or over his head and hot air, etc. And when we put things together, characters are formed. On the other hand, we can imagine what would ANN models do in this situation and the amount of training needed to tell that a person is cooking or a person is serving food. 
-[Figure 17](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_17_cook.png)
+Figure 17: cook
+![cook_character_decomposition](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_17_cook.png)
 
-[Figure 18](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_18_waiter.png)
+Figure 18: waiter
+![waiter_character_decomposition](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_18_waiter.png)
 
 Of course, Chinese characters are high level skeletal abstractions, they do not work in all situations. For example, the first picture offered above, using Chinese characters would not yield any positive result. We can probably construct that there are two people. one is holding a knife and the other holding a box and that’s it. 
 
@@ -100,8 +121,10 @@ In a more practical manner, at least, ANN models can detect things, working with
 
 Using the cook and waiter example above, ANN models can recognize two people, one cook, one waiter, we can throw this result into the character AI. 
 
-Character AI can perform a graph search. Since all words related to cooking are associated already in Chinese language we have some directions in further querying ANNs for objects. For example, we can send this picture to kitchen ANN to see if this picture is a kitchen. That association is not automatic in the English language. At the same time, character AI can direct this picture or this person to see if this cook is a famous chef. As well as trying to see what this person is cooking or not? 
-[Figure 19](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_19_words_related_to_cook.png)
+Character AI can perform a graph search. Since all words related to cooking are associated already in Chinese language we have some directions in further querying ANNs for objects. For example, we can send this picture to kitchen ANN to see if this picture is a kitchen. That association is not automatic in the English language. At the same time, character AI can direct this picture or this person to see if this cook is a famous chef. As well as trying to see what this person is cooking or not?
+
+Figure 19: characters related to cook
+![characters_related_to_cook](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_19_words_related_to_cook.png)
 
 When these answers are returned, we can generate a description (maybe with some help of NLP models) for this picture:  a waiter and a cook are in a kitchen. That cook is not a renowned chef. That cook is not cooking. This description is a comprehensible description. That description can further be cataloged and processed. 
 
