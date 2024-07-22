@@ -22,8 +22,10 @@ Convolutional neural-networks (CNNs) are used for pattern/image recognition. The
 Now let’s look at some characters 
 Figure 1: che character
 ![che_cart](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_1_che_cart.png)
+
 Figure 1A: another variation
 ![che_cart_variation](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_1_che_cart_2.png)
+
 This means a cart (车) or vehicle or quite coincidentally resembles a car. 
 
 Figure 2: che cart character progression
