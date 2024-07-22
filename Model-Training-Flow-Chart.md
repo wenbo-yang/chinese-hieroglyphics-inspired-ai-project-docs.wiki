@@ -30,9 +30,13 @@ data: [
   ...
 }
 ]
+
 Culturally friendly name (friendlyName) is provided to accommodate more people. 
+
 HashKey under data is hashed using UUIDV5 and compressed binary string, this is to quickly determine whether data is duped.
+
 Compressed_binary_string, binary string representing the prepared data including skeleton, fattened skeleton, tilted binary images.
+
 If we pass in actually images (like PNG images) to model trainer, model trainer will be responsible for turning all of them into binary strings.
 
 When model is trained, we will invoke these images and train neural networks with these images, 
@@ -40,6 +44,7 @@ Flow chart
 ![model training model flow char](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/model_training_flow_chart/model_flow_chart.png)
 
 Character Model Data Model: 
+
 {
     executionId: 'uuid_for_execution',
     updated: 1721619719141, // time stamp
