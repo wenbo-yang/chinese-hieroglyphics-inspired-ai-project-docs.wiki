@@ -5,31 +5,31 @@ Model training data flow chart:
 
 Training Data Storage Data Model: 
 
-```[
-  ```{```
-    ```id: hashed_character_uuid_for_走, // using character to hash a key for uuid (is this really needed, maybe for globlization)```
-    ```content: {```
-      ```char: '走',```
-      ```friendlyName: 'run', // culturally agnostic name for characters```
-      ```data: [```
-        ```['hashKey1', 'compressed_binary_string'], // ```
-        ```['hashKey2', 'compressed_binary_string']```
-        ```...```
-      ```]```
-    ```}```
-  ```},```
-  ```{```
-    ```id: hashed_character_uuid_for_奔,```
-    ```content: ```
-    ```{```
-      ```char: '奔',```
-      ```friendlyName: 'run_fast', ```
-      ```data: [```
-         ```...```
-      ```]```
-      ```...```
-  ```}```
-```]```
+[
+{
+id: hashed_character_uuid_for_走, // using character to hash a key for uuid (is this really needed, maybe for globlization)```
+content: {
+char: '走',
+friendlyName: 'run', // culturally agnostic name for characters
+data: [
+['hashKey1', 'compressed_binary_string'], // 
+['hashKey2', 'compressed_binary_string']
+...
+]
+}
+},
+{
+id: hashed_character_uuid_for_奔,
+content:
+{
+char: '奔',
+friendlyName: 'run_fast',
+data: [
+...
+]
+  ...
+}
+]
 Culturally friendly name (friendlyName) is provided to accommodate more people. 
 HashKey under data is hashed using UUIDV5 and compressed binary string, this is to quickly determine whether data is duped.
 Compressed_binary_string, binary string representing the prepared data including skeleton, fattened skeleton, tilted binary images.
