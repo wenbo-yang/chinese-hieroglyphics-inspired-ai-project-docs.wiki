@@ -8,3 +8,4 @@ Chinese version coming up...
 # 2. Flow Charts
 ## [Model Data and Model flow chart](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/wiki/Model-Training-Flow-Chart)
 
+## Image Recognition Flow Chart
