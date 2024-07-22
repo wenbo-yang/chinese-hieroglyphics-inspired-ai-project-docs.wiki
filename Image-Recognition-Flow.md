@@ -4,3 +4,4 @@ Image detector then pass down to Image Preprocessor component. Image Preprocesso
 
 ## Image Recognition Flow Chart
 ![image_recognition_flow_chart](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/image_recognition_flow_chart/image_recognition_flow_chart.png)
+
