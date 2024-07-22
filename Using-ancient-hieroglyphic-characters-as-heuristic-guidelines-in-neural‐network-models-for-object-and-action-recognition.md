@@ -20,22 +20,24 @@ Convolutional neural-networks (CNNs) are used for pattern/image recognition. The
 
 
 Now let’s look at some characters 
-Figure 1
+Figure 1: che character
 ![che_cart](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_1_che_cart.png)
-Figure 1A another variation
+Figure 1A: another variation
 ![che_cart_variation](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_1_che_cart_2.png)
 This means a cart (车) or vehicle or quite coincidentally resembles a car. 
 
-Figure 2
+Figure 2: che cart character progression
 ![che_cart_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_2_che_character_progression.png)
 
 And we can see there is a direct mapping from ancient to current Chinese characters. 
  
-There are plenty of other examples, some look more like the underlying object, some less. But the point is that the mapping itself has been done for you. (This is a goat or sheep).  
-Figure 3 goat
+There are plenty of other examples, some look more like the underlying object, some less. But the point is that the mapping itself has been done for you. (This is a goat or sheep).
+
+Figure 3 goat:
 ![goat_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_3_yang_goat_character_progression.png))
 
-To make things a bit more interesting, this is “ox/cow”. You can see that in oracle bone script (left most). The visual difference between a goat and an ox/cow is the curvature of the horns. 
+To make things a bit more interesting, this is “ox/cow”. You can see that in oracle bone script (left most). The visual difference between a goat and an ox/cow is the curvature of the horns.
+
 Figure 4 bovine
 ![bovine_character_progression](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/vision_document_pics/figure_4_niu_bovine_character_progression.png)
 
