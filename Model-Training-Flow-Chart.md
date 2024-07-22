@@ -4,7 +4,7 @@ Model training data flow chart:
 ![model_training_data_flow_chart](https://github.com/wenbo-yang/chinese-hieroglyphics-inspired-ai-project-docs/blob/master/model_training_flow_chart/model_training_data_flow_chart.png)
 
 Training Data Storage Data Model: 
-
+```
 [
 {
 id: hashed_character_uuid_for_走, // using character to hash a key for uuid (is this really needed, maybe for globlization)```
@@ -30,6 +30,7 @@ data: [
   ...
 }
 ]
+```
 
 Culturally friendly name (friendlyName) is provided to accommodate more people. 
 
