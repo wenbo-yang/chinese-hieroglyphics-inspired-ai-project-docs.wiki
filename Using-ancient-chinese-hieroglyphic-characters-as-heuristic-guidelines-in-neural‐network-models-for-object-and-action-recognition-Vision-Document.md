@@ -1,7 +1,7 @@
 # Abstract 
 Ancient Chinese characters, which are referred to as “oracle bone scripts (甲骨文, not to be confused with the company Oracle)”, are hieroglyphic characters. These characters are essentially “low resolution” pictures that magnify the unique features of objects or even actions. We can actually use these characters as heuristic guidelines in setting up AI models for object or action recognition.
 
-1) Since these characters already capture features, we should be able to create models based on these exemplified feature for training. We could consider this to be parallel to edge detection in CNNs. 
+1) Since these characters already capture features, we should be able to create models based on these exemplified feature for training. We could consider this to be parallel to edge detection in CNNs. Using these characters making the training and image recognition semi-transparent through neural-networks.
 
 2) If we fail at the “low-resolution” approach, we can use the unique features of Chinese characters to “infer” an action and test for that action through a model constructed for that action. (This is a mouthful, but explained below) 
 
