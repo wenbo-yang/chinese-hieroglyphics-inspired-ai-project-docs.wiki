@@ -3,7 +3,7 @@ Ancient Chinese characters, which are referred to as “oracle bone scripts (甲
 
 1) Since these characters already capture features, we should be able to create models based on these exemplified feature for training. We could consider this to be parallel to edge detection in CNNs. Using these characters making the training and image recognition semi-transparent through neural-networks.
 
-2) If we fail at the “low-resolution” approach, we can use the unique features of Chinese characters to “infer” an action and test for that action through a model constructed for that action. (This is a mouthful, but explained below) 
+2) characters can describe action and further more if we can't get action directly, we can use the unique features of Chinese characters to “infer” an action and test for that action through a model constructed for that action. (This is a mouthful, but explained below) 
 
 3) In 2) when we "infer" a meaning we actually use the composition method to compose a character. Many characters in Chinese language is composed of smaller components, when we identify individual components and then put them together, they may compose into a new character. This character again will generally describe the situation. The question is only how we are going to put these smaller components together. 
 
