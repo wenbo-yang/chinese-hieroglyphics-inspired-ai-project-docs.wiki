@@ -5,7 +5,7 @@ Ancient Chinese characters, which are referred to as “oracle bone scripts (甲
 
 2) If we fail at the “low-resolution” approach, we can use the unique features of Chinese characters to “infer” an action and test for that action through a model constructed for that action. (This is a mouthful, but explained below) 
 
-3) Now, imagine we are looking at a complex scene or even video with objects and actions and we want to be able to describe that scene, the added advantage of using the Chinese characters is that the process of this describing the scene become semi-transparent. 
+3) In 2) when we "infer" a meaning we actually use the composition method to compose a character. Many characters in Chinese language is composed of smaller components, when we identify individual components and then put them together, they may compose into a new character. This character again will generally describe the situation. The question is only how we are going to put these smaller components together. 
 
 4) One more unique feature of Chinese language is that, ancient chinese language does not have grammar. This makes sense, because each character is a “description of something” of its own. They are self contained. Lobbing these characters together may make sense. We may still need to employ a language model of ancient Chinese literature to do this. 
 
@@ -123,7 +123,7 @@ Figure 15: weighting for human body
 
 (find reference for this picture)
 
-# 3. Using the characters to infer “Utilities” 
+# 3. Using the smaller characters to compose a more complex character 
 Chinese characters offer very high level abstractions of an action. A character on its own has meaning. Many characters can be a verb, a noun, an adjective and even an adverb in different situations. An example of this is the “cook vs waiter” example. This is a very classic example of training an AI model to differentiate between two types of people based on visual cues. However, a cook is a cook because he cooks. A waiter is a waiter because he waits tables and serves food.
 
 Figure 16: cook waiter example
